@@ -1,0 +1,12 @@
+{
+  "name": "remote-viewer-signaling",
+  "version": "1.0.0",
+  "description": "Signaling server for Remote Viewer: matches sharer/viewer by ID+password and relays WebRTC handshake messages.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
